@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+   <style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .parent{
+        display: grid;
+         grid-template-columns: repeat(12,1fr);
+         grid-template-rows: repeat(12,1fr);
+         gap:10px
+                   
+    }
+    .box{
+        background-color: rgb(111, 107, 107);
+        font-size: 3rem;
+        border: 2px solid white;
+    }
+    .box:nth-child(1){
+        background-color: rgb(31, 31, 32); 
+        grid-column: span 3;
+        grid-row: span 12;
+       
+    }
+
+    .box:nth-child(2){
+        background-color: rgb(57, 119, 57); 
+        grid-column: span 9;
+        grid-row: span 1;
+       
+    }
+    .box:nth-child(3){
+        background-color: rgb(127, 30, 211);
+        grid-column: span 9;
+        grid-row: span 3;
+    }
+    .card{
+        grid-column: span 3;
+        grid-row: span 2;
+    }
+
+    .footer{
+        grid-column: span 9;
+        grid-row: span 1;
+    }
+    .card2{
+        grid-column: span 9;
+        grid-row: span 3;
+        display: grid;
+        grid-auto-flow: column;
+    }
+    .card-box:nth-child(1){
+        grid-column: span 3;
+        grid-row: span 2;
+    }
+    .card-box:nth-child(2)  {
+        grid-column: span 3;
+        grid-row: span 2;
+    }
+
+    .navbar{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+
+    ul{
+        display: flex;
+        list-style: none;
+        gap: 20px;
+    }
+   
+
+   </style>
+</head>
+<body>
+
+    <div class="parent">
+        <div class="box sidebar"> ABCDEFGHI</div>
+        <div class="box navbar">
+            <h2>logo</h2>
+            
+            <ul>
+                <li>home</li>
+                <li>about</li>
+                <li>contact</li>
+            </ul>
+        </div>
+        <div class="box hero">A</div>
+        <div class="box card">B</B></div>
+        <div class="box card">C</div>
+        <div class="box card">D</div>
+        <div class="box card">E</div>
+        <div class="card2">
+        <div class="box card-box">F</div>
+        <div class="box card-box">G</div>
+        </div>
+        
+        <div class="box footer">12</div>
+
+
+    </div>
+    
+</body>
+</html>
